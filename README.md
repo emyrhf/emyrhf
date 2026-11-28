@@ -1,5 +1,16 @@
-# 𝓔𝓶𝔂 𝓕𝓾𝓻𝓽𝓪𝓭𝓸
+<!-- <div align="center">
+
+<img src="./banner.svg" alt="Emily Furtado - Desenvolvedora" width="100%"/>
+
+<br/>
+</div>
+
+--- -->
+
              
+
+# 𝓔𝓶𝔂 𝓕𝓾𝓻𝓽𝓪𝓭𝓸
+           
 
 ## `> SOBRE_MIM`
 
