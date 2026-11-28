@@ -1,4 +1,4 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emily Furtado - Desenvolvedora" xmlns:c2pa="http://c2pa.org/manifest">
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emy Furtado - Desenvolvedora" xmlns:c2pa="http://c2pa.org/manifest">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -57,13 +57,13 @@
 
   <!-- Nome -->
   <text x="60" y="196" font-size="76" font-weight="bold" fill="url(#name)" opacity="0">
-    Emily Furtado
+    Emy Furtado
     <animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.8s" fill="freeze"/>
   </text>
 
   <!-- Tagline -->
   <text x="62" y="244" font-size="24" fill="#c9d1d9" opacity="0">
-    Estudante de ADS <tspan fill="#6e7681">•</tspan> Desenvolvedora <tspan fill="#6e7681">•</tspan> Apaixonada por tecnologia
+    Estudante de Análise e Desenvolvimento de Sistemas 
     <animate attributeName="opacity" from="0" to="1" begin="2.2s" dur="0.8s" fill="freeze"/>
   </text>
 
